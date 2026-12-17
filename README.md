@@ -22,6 +22,10 @@ Usado na festa Holding Sessions, em dezembro de 2026.
 | App | Electron, JavaScript |
 | API | Cloudflare Workers, D1, API da Claude |
 
-## Código
+## Sobre este repositório
 
-O código é privado, porque o app é um produto. Posso mostrar em uma conversa: [LinkedIn](https://www.linkedin.com/in/heitor-do-nascimento-diniz-8206b9148/).
+O HDLux é um produto comercial, de código fechado. Aqui fica só a apresentação: o código não está disponível nem é de uso livre.
+
+Interesse no app ou quer uma demonstração? Fale comigo no [LinkedIn](https://www.linkedin.com/in/heitor-do-nascimento-diniz-8206b9148/).
+
+© 2026 Heitor do Nascimento Diniz. Todos os direitos reservados.
